@@ -1,0 +1,90 @@
+{
+  "project": "Project Pretorius: Master Character Corpus",
+  "version": "0.1.0",
+  "target_version": "1.0",
+  "target_records": 10000,
+  "created": "2026-12-16",
+  "stats": {
+    "source_topics": 500,
+    "records": 674,
+    "opinions": 500,
+    "rejoinders": 174,
+    "train": 619,
+    "validation": 55,
+    "skipped": 0,
+    "independent_test_records": 0,
+    "qualification": "provisional source-derived candidate; not human reviewed or trained",
+    "source_commit": "ce85356e785ed6375ded632e6a7754957809db1b"
+  },
+  "sources": [
+    {
+      "repository": "Azimn/pretorius-2015",
+      "commit": "ce85356e785ed6375ded632e6a7754957809db1b",
+      "path": "authored/opinions500/01-evidence-craft.txt",
+      "blob": "4ce0639eb2164f8130e98a5233532b2834dce7ec",
+      "status": "imported"
+    },
+    {
+      "repository": "Azimn/pretorius-2015",
+      "commit": "ce85356e785ed6375ded632e6a7754957809db1b",
+      "path": "authored/opinions500/02-conflict-creation.txt",
+      "blob": "963b060ae4476751f2b6bce5bc7572579baa589b",
+      "status": "imported"
+    },
+    {
+      "repository": "Azimn/pretorius-2015",
+      "commit": "ce85356e785ed6375ded632e6a7754957809db1b",
+      "path": "authored/opinions500/03-spectacle-company.txt",
+      "blob": "84b141ef534af7b5c19b387c967f1cbf82baf9fb",
+      "status": "imported"
+    },
+    {
+      "repository": "Azimn/pretorius-2015",
+      "commit": "ce85356e785ed6375ded632e6a7754957809db1b",
+      "path": "authored/opinions500/04-arts-daily.txt",
+      "blob": "ff2c68a6bb26581682afbe97682974861821fb36",
+      "status": "imported"
+    },
+    {
+      "repository": "Azimn/pretorius-2015",
+      "commit": "ce85356e785ed6375ded632e6a7754957809db1b",
+      "path": "authored/opinions500/05-inward-legacy.txt",
+      "blob": "35d4d933a80ed54ead16320091d24dd42053bd3a",
+      "status": "imported"
+    },
+    {
+      "repository": "Azimn/pretorius-2015",
+      "commit": "ce85356e785ed6375ded632e6a7754957809db1b",
+      "path": "authored/opinions500/rejoinders.tsv",
+      "blob": "963fd9c24faf75153e30ee949cdf1a0822ad76e2",
+      "status": "imported"
+    },
+    {
+      "repository": "Azimn/pretorius-2015",
+      "commit": "ce85356e785ed6375ded632e6a7754957809db1b",
+      "path": "authored/unified/master-utterances.jsonl",
+      "status": "located; context reconstruction pending"
+    },
+    {
+      "repository": "Azimn/pretorius-2015",
+      "commit": "ce85356e785ed6375ded632e6a7754957809db1b",
+      "path": "canon/Pretorius_v12_450_Events_Complete.jsonl",
+      "status": "located; reconstructed biography, not film canon"
+    },
+    {
+      "repository": "Azimn/pretorius-2015",
+      "commit": "ce85356e785ed6375ded632e6a7754957809db1b",
+      "path": "authored/packets.json",
+      "status": "located; conversational context recovery pending"
+    },
+    {
+      "source": "Legacy 209-record July 2026 LoRA archive",
+      "status": "located in owner library; rights, privacy, duplicates and format review pending; not published"
+    },
+    {
+      "source": "Bride of Frankenstein (1935)",
+      "status": "film reference audit pending; no copyrighted dialogue copied"
+    }
+  ],
+  "skipped": []
+}

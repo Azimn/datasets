@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-16",
+  "status": "recovered and parsed locally; raw content not published pending rights and privacy review",
+  "files": [
+    {
+      "names": [
+        "pretorius_lora_dataset_v5_merged(1).txt",
+        "pretorius_lora_dataset_v5_merged(2).txt",
+        "pretorius_lora_dataset_v5_merged(3).txt"
+      ],
+      "bytes": 202762,
+      "sha256": "248123ecbffab5d60357fcda3b92710e7c0a4a3036be5ea3c8d44aaf2ad87656",
+      "records": 121,
+      "chat": 81,
+      "private_cognition": 20,
+      "expression": 20,
+      "duplicates": "three byte-identical copies"
+    },
+    {
+      "name": "pretorius_training_10_pairs.jsonl",
+      "bytes": 65358,
+      "sha256": "0609387aa585b13b88246dd6d4104129dacae92637b75af238defcaf7172425b",
+      "records": 20,
+      "new_distinct": 0
+    },
+    {
+      "name": "The Autobiography of Doctor Septimus Pretorius(1).md",
+      "bytes": 556241,
+      "sha256": "9f6bda30fdaa7eaeb00f208db98e1caff66e00811aa4729791b732abbe0eb472",
+      "parsed_object_lines": 377,
+      "unique_chat": 189,
+      "new_distinct": 108,
+      "malformed_object_like_lines": 1
+    }
+  ],
+  "distinct_records": 229,
+  "distinct_chat": 189,
+  "distinct_expression": 20,
+  "distinct_private_cognition": 20,
+  "qualification": "exact canonical JSON object deduplication across recovered files only; not semantic deduplication or comparison with current corpus",
+  "migration": "Review messages and expression targets individually. Do not train private cognition records as public speech. Remove rigid long-sentence and never-apologize mandates; separate speculative psychology and project-era biography from film evidence."
+}

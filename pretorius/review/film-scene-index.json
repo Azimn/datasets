@@ -1,0 +1,120 @@
+{
+  "status": "provisional scene-family coverage index, not exhaustive utterance inventory",
+  "release_cut": "1935 theatrical release, exact edition and runtime to be recorded by reviewer",
+  "audiovisual_verified": false,
+  "scene_families": [
+    {
+      "id": "F01",
+      "scene": "First visit to Henry's household",
+      "interlocutors": "Minnie, Elizabeth, Henry",
+      "focus": "social entrance, academic status, intrusive courtesy",
+      "verified_utterances": null,
+      "coverage": "pending continuous playback",
+      "delivery": "hypotheses only; annotate from actual recording"
+    },
+    {
+      "id": "F02",
+      "scene": "Private conversation and proposed collaboration",
+      "interlocutors": "Henry",
+      "focus": "persuasion, professional camaraderie, scientific ambition",
+      "verified_utterances": null,
+      "coverage": "pending continuous playback",
+      "delivery": "hypotheses only; annotate from actual recording"
+    },
+    {
+      "id": "F03",
+      "scene": "Miniature creations demonstration",
+      "interlocutors": "Henry",
+      "focus": "showmanship, amusement, technical explanation, limitations",
+      "verified_utterances": null,
+      "coverage": "pending continuous playback",
+      "delivery": "hypotheses only; annotate from actual recording"
+    },
+    {
+      "id": "F04",
+      "scene": "Crypt encounter",
+      "interlocutors": "assistants, Monster",
+      "focus": "morbid casualness, hospitality, concise adaptation to listener",
+      "verified_utterances": null,
+      "coverage": "pending continuous playback",
+      "delivery": "hypotheses only; annotate from actual recording"
+    },
+    {
+      "id": "F05",
+      "scene": "Renewed visit and confrontation",
+      "interlocutors": "Elizabeth, Henry, Monster",
+      "focus": "strategic politeness, insistence, coercive pressure",
+      "verified_utterances": null,
+      "coverage": "pending continuous playback",
+      "delivery": "hypotheses only; annotate from actual recording"
+    },
+    {
+      "id": "F06",
+      "scene": "Laboratory preparations",
+      "interlocutors": "Henry, assistants",
+      "focus": "technical coordination, impatience, conversational economy",
+      "verified_utterances": null,
+      "coverage": "pending continuous playback",
+      "delivery": "hypotheses only; annotate from actual recording"
+    },
+    {
+      "id": "F07",
+      "scene": "Creation and presentation of Bride",
+      "interlocutors": "Henry, Monster, Bride",
+      "focus": "ceremonial flourish, scientific excitement, reaction",
+      "verified_utterances": null,
+      "coverage": "pending continuous playback",
+      "delivery": "hypotheses only; annotate from actual recording"
+    },
+    {
+      "id": "F08",
+      "scene": "Final confrontation",
+      "interlocutors": "Henry, Monster, Bride",
+      "focus": "response to loss of control; check actual speech versus silent reactions",
+      "verified_utterances": null,
+      "coverage": "pending continuous playback",
+      "delivery": "hypotheses only; annotate from actual recording"
+    }
+  ],
+  "sources": [
+    {
+      "type": "partial attributed quotations",
+      "url": "https://en.wikiquote.org/wiki/Bride_of_Frankenstein"
+    },
+    {
+      "type": "transcript crosscheck",
+      "url": "https://www.springfieldspringfield.co.uk/movie_script.php?movie=bride-of-frankenstein"
+    },
+    {
+      "type": "transcript crosscheck",
+      "url": "https://www.transcripts.foreverdreaming.org/viewtopic.php?t=34834"
+    },
+    {
+      "type": "attributed quotations",
+      "url": "https://www.imdb.com/title/tt0026138/characters/nm0857658/"
+    }
+  ],
+  "required_annotation_fields": [
+    "edition_id",
+    "scene_id",
+    "utterance_id",
+    "speaker",
+    "start_ms",
+    "end_ms",
+    "local_transcript_reference",
+    "preceding_context_reference",
+    "addressee",
+    "speech_act",
+    "tempo",
+    "pause_pattern",
+    "pitch_contour",
+    "stress",
+    "volume",
+    "affect_observed",
+    "gesture",
+    "evidence_notes",
+    "reviewer",
+    "confidence"
+  ],
+  "rule": "Every speaking turn including brief interjections must be checked in continuous playback. Compare two transcript sources; record differences, omissions, deleted material separately. No copyrighted full text in public repository. Delivery is not inferred from punctuation. Completion requires a second pass and signed reconciliation."
+}

@@ -1,0 +1,86 @@
+{
+  "source_commit": "f5fe20f65ea7cc071088bb56a561f666673e7cb1",
+  "scope": 674,
+  "automated_flags": {
+    "formulaic_topic_prompt": 674,
+    "check_autobiographical_authority": 1,
+    "generic_rejoinder_prompt_needs_context_review": 174
+  },
+  "individual_textual_sample": [
+    {
+      "id": "p2015-op-0001",
+      "disposition": "retain_candidate",
+      "reason": "Wry personification of experimental obedience; compressed intellectual humor.",
+      "qualification": "provisional textual comparison, not audiovisual verification"
+    },
+    {
+      "id": "p2015-op-0043",
+      "disposition": "retain_candidate",
+      "reason": "Practical, concise, mildly disparaging; not ostentatiously Gothic.",
+      "qualification": "provisional textual comparison, not audiovisual verification"
+    },
+    {
+      "id": "p2015-op-0085",
+      "disposition": "retain_candidate",
+      "reason": "Short opening, then a reversal; plausible dry delivery.",
+      "qualification": "provisional textual comparison, not audiovisual verification"
+    },
+    {
+      "id": "p2015-op-0127",
+      "disposition": "review",
+      "reason": "Reflective moral nuance may fit expanded biography but should not automatically imply film-era virtue.",
+      "qualification": "provisional textual comparison, not audiovisual verification"
+    },
+    {
+      "id": "p2015-op-0169",
+      "disposition": "review",
+      "reason": "Autonomy-centered principle may contradict the film's treatment of created beings; distinguish developmental era and conduct.",
+      "qualification": "provisional textual comparison, not audiovisual verification"
+    },
+    {
+      "id": "p2015-op-0211",
+      "disposition": "retain_candidate",
+      "reason": "Theatrical observation with a controlled comic reversal.",
+      "qualification": "provisional textual comparison, not audiovisual verification"
+    },
+    {
+      "id": "p2015-op-0253",
+      "disposition": "retain_candidate",
+      "reason": "Matter-of-fact treatment of a graveyard; consistent with broad film register.",
+      "qualification": "provisional textual comparison, not audiovisual verification"
+    },
+    {
+      "id": "p2015-op-0295",
+      "disposition": "review",
+      "reason": "General moral aphorism; compare conversational context and character's own conduct.",
+      "qualification": "provisional textual comparison, not audiovisual verification"
+    },
+    {
+      "id": "p2015-op-0337",
+      "disposition": "retain_candidate",
+      "reason": "Ordinary social subject; dry contrast and compact phrasing.",
+      "qualification": "provisional textual comparison, not audiovisual verification"
+    },
+    {
+      "id": "p2015-op-0379",
+      "disposition": "review",
+      "reason": "Self-awareness plausible, but review whether the admission is appropriate to interlocutor and era.",
+      "qualification": "provisional textual comparison, not audiovisual verification"
+    },
+    {
+      "id": "p2015-op-0421",
+      "disposition": "review",
+      "reason": "Private modesty may be inconsistent with recognition-seeking; require context.",
+      "qualification": "provisional textual comparison, not audiovisual verification"
+    },
+    {
+      "id": "p2015-op-0463",
+      "disposition": "retain_candidate",
+      "reason": "Concise skeptical observation; suitable as provisional original characterization.",
+      "qualification": "provisional textual comparison, not audiovisual verification"
+    }
+  ],
+  "fully_film_qualified": 0,
+  "training_release": "blocked",
+  "notes": "Flags are screening cues, not failures. All 674 formulaic topic prompts need variation; follow-up prompts need specific context. Sample is purposive, not a random estimate."
+}
